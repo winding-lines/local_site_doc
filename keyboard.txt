@@ -1,0 +1,18 @@
+*keyboard.txt*  Personal keyboard mappings reference
+
+==============================================================================
+CONTENTS                                                    *keyboard-contents*
+
+  1. Iris LM Hold Combinations .............. |iris-holds|
+
+==============================================================================
+1. IRIS LM HOLD COMBINATIONS                                     *iris-holds*
+
+Hold key combinations for Iris LM keyboard:
+
+       R \  T |    Y =
+  D [  F ]  G _
+  C {  V }  B -    N +
+
+==============================================================================
+vim:tw=78:ts=8:ft=help:norl:
